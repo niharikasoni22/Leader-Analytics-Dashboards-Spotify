@@ -57,7 +57,7 @@ Define stakeholder-specific KPIs, clean and validate quarterly financial and use
 ### Growth & Strategy Leadership
 1. **Margin Holding While Premium Scales** — Gross margin held at **25.57%** (+0.11 pp YoY) while Premium MAUs grew **27.42%**, so growth is not coming at the expense of margin.
 2. **Premium Penetration Slipping** — Premium users made up **44.16%** of MAUs, down **0.74 pp** from 2019: the paid base is growing, but the ad-supported base is growing faster.
-3. **Premium Momentum** — The user-momentum forecast projects **452** Premium MAUs vs. **256** ad-supported MAUs by Q1 2025, pointing to Premium as the main growth engine.
+3. **Ad-Supported Growth Outpacing Premium** — The user-momentum forecast projects **~452** ad-supported vs. **~256** Premium MAUs by Q1 2025. Unless conversion improves, the gap keeps widening and Premium penetration keeps falling.
 
 ### Value & Revenue Leadership
 1. **Volume-Driven Revenue Growth** — Premium revenue grew **17.24%** to **7,135** while Premium ARPU fell **7.96%** YoY — growth comes from more subscribers, not higher revenue per subscriber. ARPU warrants further analysis (pricing mix, family/student plans, regional expansion).
