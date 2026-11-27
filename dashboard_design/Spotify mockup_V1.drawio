@@ -1,0 +1,169 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="t5qh196sdj1VqWoFXIpQ">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="700" width="710" x="59" y="57.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="670" width="65" x="377.5" y="-230" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="670" width="591.25" x="114.38" y="110.63" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Growth &amp;amp; Strategy Dashboard&lt;/b&gt;" vertex="1">
+          <mxGeometry height="52.5" width="310" x="80" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Filters&lt;/b&gt;&lt;div&gt;Year, City, Tenure bucket, Device type,&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;User preferences (Skip rate)&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52.5" width="274" x="396" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="570" width="110" x="80" y="157.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="570" width="538.5" x="200" y="157.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="700" width="710" x="59" y="837.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="670" width="165.62" x="327.2" y="677.82" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="142.5" width="330" x="80" y="937.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;div&gt;&lt;b&gt;Revenue stream&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Line charts&lt;/div&gt;$ from direct Premium sign-ups, ad-conversions, Promo/trial conversions&amp;nbsp;&lt;div&gt;(across years, customer segments)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="142.5" width="308.5" x="430" y="937.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="700" width="710" x="59" y="1597.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="671.41" width="137.13" x="342.15" y="1422.88" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Logo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="52.5" width="40" x="690" y="78.75" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="670" width="65" x="377.5" y="549.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Value Dashboard&lt;/b&gt;" vertex="1">
+          <mxGeometry height="52.5" width="310" x="80" y="857.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Filters&lt;/b&gt;&lt;div&gt;Customer segments (age), City, User origin (ad-converts, trial-converts, direct, other)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52.5" width="274" x="396" y="857.5" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Logo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="52.5" width="40" x="690" y="858.25" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="670" width="65" x="382.51" y="1310" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Operations &amp;amp; Efficiency Dashboard&lt;/b&gt;" vertex="1">
+          <mxGeometry height="52.5" width="310" x="85.00999999999999" y="1618" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Filters&lt;br&gt;&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Customer segments (age), City,&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;&lt;/span&gt;Year,&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52.5" width="274" x="401.01" y="1618" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Logo&lt;/b&gt;" vertex="1">
+          <mxGeometry height="52.5" width="40" x="695.01" y="1618.75" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-51" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&amp;nbsp;&lt;/b&gt;&lt;div&gt;# Premium subs&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Current,&lt;br&gt;&lt;div&gt;YoY delta,&lt;/div&gt;&lt;/div&gt;&lt;div&gt;Net additions&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="90" x="90" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Tenure bucket&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Current,&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;YoY delta&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="90" x="90" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&amp;nbsp;&lt;/b&gt;&lt;div&gt;Conversion velocity&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Avg days to convert&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="90" x="90" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-63" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Avg age for Permium / ad-based subs&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Current,&amp;nbsp;&lt;/div&gt;&lt;div&gt;YoY delta&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="90" x="90" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;User growth trends&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Area chart&lt;/div&gt;&lt;div&gt;#users across Premium &amp;amp; ad-based subscriptions&lt;br&gt;(across dynamic filters)&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="520" x="210" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-65" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="" vertex="1">
+          <mxGeometry height="209.5" width="520" x="209.25" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;Conversion rate, Churn rate, Reactivation rate&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Line charts&lt;/div&gt;&lt;div&gt;% ad conversions to Premium&lt;/div&gt;&lt;div&gt;% Premium users who cancel&lt;/div&gt;&lt;div&gt;% Premium users who reactivate&lt;/div&gt;&lt;div&gt;(across dynamic filters)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="520" x="209.25" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-67" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;b&gt;Cohort retention&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Heat map&lt;/div&gt;&lt;div&gt;Signup start date &amp;amp; cancellation date across cohorts&lt;/div&gt;" vertex="1">
+          <mxGeometry height="164.5" width="160" x="220" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;div&gt;&lt;b&gt;Subscriber Mix&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;Donut chart&lt;div&gt;Family vs. Individual vs. Student vs. other tiers&lt;/div&gt;" vertex="1">
+          <mxGeometry height="164.5" width="164.99" x="395.01" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-69" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="&lt;div&gt;&lt;b&gt;Market share&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Filled map&lt;/div&gt;&lt;div&gt;%ad conversions across cities&lt;/div&gt;" vertex="1">
+          <mxGeometry height="164.5" width="150" x="570" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&amp;nbsp;&lt;/b&gt;&lt;div&gt;Total $ from Premium subs&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Current,&lt;br&gt;&lt;div&gt;YoY delta&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="90" x="90" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&lt;/b&gt;&lt;div&gt;Premium ARPU&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Current,&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;YoY delta&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="90" x="305.01" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&amp;nbsp;&lt;/b&gt;&lt;div&gt;Total $ via ads&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Current,&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div&gt;YoY delta&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="90" x="195.01" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-73" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="670" width="397.8" x="216.11" y="983.59" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="380" width="304.99" x="85.01" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="380" width="335.01" x="400" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-81" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;div&gt;&lt;b&gt;Revenue generating ad-partners&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Bar chart&lt;/div&gt;%Ad converts, total ad revenue for category/industry of $ generating ad-partners" vertex="1">
+          <mxGeometry height="180" width="280" x="100" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-82" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;Profitability across cities&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Filled map&lt;/div&gt;&lt;div&gt;ARPU across cities&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="320.76" x="410" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-83" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;b&gt;Revenue across subscription tiers&amp;nbsp;&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Tree map&lt;div&gt;Family vs. Individual vs. Student vs. other tiers&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="170" width="319.25" x="410" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-84" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=0;" value="&lt;div&gt;&lt;b&gt;Ad segment ROI&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Scatter plot&lt;/div&gt;%Conversion rate vs. Total $ generated across category/industry of ad-clients" vertex="1">
+          <mxGeometry height="170" width="280" x="100" y="1330" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&amp;nbsp;&lt;/b&gt;&lt;div&gt;Gross margin&amp;nbsp;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;(Total $ - cost of $ / total $)&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Current,&lt;br&gt;&lt;div&gt;YoY delta&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="130" x="90" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&lt;/b&gt;&lt;div&gt;Customer acquisition cost&lt;/div&gt;&lt;div&gt;(Marketing cost / new users)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Current,&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;YoY delta&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="150" x="230" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&amp;nbsp;&lt;/b&gt;&lt;div&gt;Avg cost of revenue per stream&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;Current,&lt;/div&gt;&lt;div&gt;YoY delta&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="125.01" x="610" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#0000FF;strokeWidth=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="670" width="448.21" x="190" y="1728" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;rotation=0;" value="&lt;b&gt;KPI&amp;nbsp;&lt;/b&gt;&lt;div&gt;LTV : CAC&lt;/div&gt;&lt;div&gt;Lifetime value (ARPU * subscription tenure) / Customer acquisition cost (Sales+marketing cost / # new users)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="201.39" x="388.61" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="430" width="315.01" x="420" y="1850" as="geometry" />
+        </mxCell>
+        <mxCell id="aR14jUHeEmYOQpe1Gw1q-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#FF0080;strokeWidth=1;" value="" vertex="1">
+          <mxGeometry height="430" width="320" x="90" y="1850" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#0000FF;fillColor=none;" value="&lt;b&gt;Marketing spend - most expensive&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;/ least performing channels&lt;/span&gt;&lt;/b&gt;&lt;div&gt;&lt;br&gt;&lt;div&gt;Line chart&lt;/div&gt;&lt;div&gt;Total spend vs. conversion rate on various channels&lt;br&gt;&lt;/div&gt;&lt;div&gt;(across years, cities, customer segments)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="300" x="100" y="1860" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#0000FF;fillColor=none;" value="&lt;b&gt;Royalties spend&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Bar chart&lt;/div&gt;&lt;div&gt;Royalty payments across genre&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;(across years)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="204.29" width="300" x="100" y="2070" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#0000FF;fillColor=none;" value="&lt;div&gt;&lt;b&gt;CAC across customer segments&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Box &amp;amp; whisker plot&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;CAC across customer segments&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="203" width="294.25" x="425.75" y="2070" as="geometry" />
+        </mxCell>
+        <mxCell id="DyYFzSqnBZVcN6w4kZO2-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#0000FF;fillColor=none;" value="&lt;b&gt;ROI on R&amp;amp;D spend&lt;/b&gt;&amp;nbsp;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;R&amp;amp;D expenditure vs. %customer retention&lt;div&gt;(across years, customer segments)&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="294.25" x="425.75" y="1860" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
