@@ -42,10 +42,10 @@ Define stakeholder-specific KPIs, clean and validate quarterly financial and use
 
 | Artifact |
 |---|
-| Dashboard Mock-Ups (V1, V2) |
-| Design Plans (V1, V2) |
+| Dashboard Mock-Ups |
+| Design Plans |
 | Excel (cleaned data) |
-| Tableau Dashboards (Growth & Strategy, Value, Operations) |
+| Tableau Dashboards (Leaders of Growth & Strategy, Value, Operations teams) |
 | Closing Report |
 
 ---
